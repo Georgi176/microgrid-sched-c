@@ -1,0 +1,4 @@
+build/
+*.o
+microgrid-sched
+test_*
